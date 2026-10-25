@@ -2,7 +2,7 @@
 
 Hierarchical multi-agent system with a central orchestrator (Chief of Staff) and specialised desks.
 
-## Hierarchy
+## Team structure
 
 ## Architecture
 - **COS (Orchestrator)** — mission board, daily sitrep, and coordination of specialised desks.
