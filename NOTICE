@@ -1,0 +1,24 @@
+NOTICE
+
+Code snippets: view only
+------------------------
+The code snippets in these folders are view only:
+
+  snippets/ledger/
+  snippets/hq-dashboard/
+  snippets/plaasboek/
+  snippets/aether-timetable/
+  draftaye/
+  phanes/
+
+Copyright (c) 2026 gapermossel. All rights reserved.
+
+These snippets are published for viewing only. They are not licensed for reuse.
+No permission is granted to copy, modify, distribute, sublicense or reuse them,
+in whole or in part, without the copyright holder's prior written permission.
+Viewing them on GitHub is allowed.
+
+Freeware bots
+-------------
+The freeware bots in freeware-bots/ are not covered by this notice. They are
+under their own MIT licence (see the LICENSE files inside freeware-bots/snippets/).

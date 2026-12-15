@@ -1,5 +1,7 @@
 # Code samples
 
+> **View only. All rights reserved. Not licensed for reuse.** The code snippets in this repo's `snippets/` and `draftaye/` folders may be viewed, but they are not licensed for copying, modification or reuse. See [`NOTICE`](../NOTICE).
+
 Short excerpts copied from our own apps and lightly cleaned up for public
 reading. Names, data and config are placeholders. Each file has a header saying
 what it does and where it comes from. There is one folder per app. The Python

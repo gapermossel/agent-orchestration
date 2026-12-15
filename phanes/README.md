@@ -1,5 +1,7 @@
 # Phanes
 
+> **View only. All rights reserved. Not licensed for reuse.** The code in this folder may be viewed, but it is not licensed for copying, modification or reuse. See [`NOTICE`](../NOTICE).
+
 Ollama Modelfiles for the four Phanes local models. Each file sets a base model, the chat template, a system prompt and sampling parameters.
 
 | Model | Purpose (from its system prompt) | Base model | num_ctx | num_predict | temperature | top_p | repeat_penalty |
